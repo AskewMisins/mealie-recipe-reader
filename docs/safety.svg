@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 164" width="900" height="164" role="img" aria-label="Keep it at home. Home network or VPN only. Never open to the internet. Use it at your own risk. There is no guarantee.">
+<rect x="1.5" y="1.5" width="897" height="161" rx="18" fill="#1d2b27" stroke="#ffc857" stroke-width="3"/>
+<g fill="none" stroke="#ffc857" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M52 78 90 44l38 34v44a6 6 0 0 1-6 6H58a6 6 0 0 1-6-6z"/><path d="m40 84 50-45 50 45"/><rect x="78" y="92" width="24" height="20" rx="4"/><path d="M83 92v-6a7 7 0 0 1 14 0v6"/></g>
+<g font-family="-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="172" y="62" font-size="38" font-weight="700" fill="#ffc857">Keep it at home</text>
+<text x="172" y="101" font-size="25" fill="#ffffff">Home network or VPN only. Never open to the internet.</text>
+<text x="172" y="135" font-size="22" fill="#b9c9c3">Use it at your own risk. There is no guarantee.</text>
+</g></svg>

@@ -1,0 +1,11 @@
+settings.ini
+*.env
+.env
+*.key
+*.pem
+*.pass
+*.log
+*.db
+*.bak-*
+__pycache__/
+*.pyc

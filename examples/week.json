@@ -1,0 +1,32 @@
+[
+  {
+    "@type": "Recipe",
+    "name": "Garlic chicken with potatoes",
+    "recipeCategory": "Dinner",
+    "recipeYield": "4 people",
+    "prepTime": "PT15M",
+    "cookTime": "PT45M",
+    "recipeIngredient": ["800 g chicken thighs", "6 garlic cloves, crushed", "1 kg potatoes", "2 tbsp olive oil", "1 lemon", "2 dl cream", "1 bunch parsley", "Salt and pepper"],
+    "recipeInstructions": ["Heat the oven to 200 °C.", "Cut the potatoes in wedges and mix them with oil, garlic, salt and pepper.", "Put the chicken on top and squeeze the lemon over it.", "Roast for 45 minutes. Pour the cream around it for the last 10."]
+  },
+  {
+    "@type": "Recipe",
+    "name": "Lemon pasta",
+    "recipeCategory": "Dinner",
+    "recipeYield": "4 people",
+    "prepTime": "PT10M",
+    "cookTime": "PT15M",
+    "recipeIngredient": ["400 g dry pasta", "2 lemons", "3 garlic cloves", "3 dl cream", "100 g parmesan", "½ bunch parsley, chopped", "1 tbsp olive oil", "Salt and pepper"],
+    "recipeInstructions": ["Boil the pasta.", "Fry the garlic gently in the oil. Add the cream and the zest and juice of the lemons.", "Mix in the pasta and the cheese. Parsley on top."]
+  },
+  {
+    "@type": "Recipe",
+    "name": "Potato and leek soup",
+    "recipeCategory": "Lunch",
+    "recipeYield": "4 people",
+    "prepTime": "PT15M",
+    "cookTime": "PT25M",
+    "recipeIngredient": ["500 g potatoes", "2 leeks", "1 onion", "1 garlic clove", "1 l vegetable stock", "1 dl cream", "2 tbsp butter", "Salt and pepper, to taste"],
+    "recipeInstructions": ["Fry onion, leek and garlic in the butter until soft.", "Add potatoes and stock. Boil for 20 minutes.", "Blend it, add the cream and taste."]
+  }
+]
