@@ -1,6 +1,9 @@
 """Talks to Mealie. Only adds: it never changes or deletes a unit, a food or a recipe that was there before."""
+import ipaddress
 import json
+import socket
 import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass, field
 
@@ -8,6 +11,26 @@ from . import Problem
 from .files import read_file
 from .lines import Foods, split_line
 from .words import NEW_UNITS, UNITS
+
+
+VPN = ipaddress.ip_network("100.64.0.0/10")  # what Tailscale hands out
+
+
+def key_would_be_readable(address):
+    """True for http:// to an address on the internet: anybody on the way could read the key. At home or in a VPN it's fine."""
+    url = urllib.parse.urlsplit(address)
+    if url.scheme == "https":
+        return False
+    try:
+        found = socket.getaddrinfo(url.hostname, None, type=socket.SOCK_STREAM)
+    except (OSError, UnicodeError):
+        return False  # no such address: nothing is sent, and call() says so
+    for *_, place in found:
+        ip = ipaddress.ip_address(place[0].split("%")[0])
+        ip = getattr(ip, "ipv4_mapped", None) or ip
+        if ip.is_global and not (ip.version == 4 and ip in VPN):
+            return True
+    return False
 
 
 @dataclass

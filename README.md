@@ -65,6 +65,8 @@ key = the long text from step 2
 
 The address is what you see in the browser when Mealie is open, without anything after the port number.
 
+`http://` is fine at home or in a VPN. For an address on the internet the program wants `https://`, because otherwise others could read your key on the way. It stops before it sends anything.
+
 ### 4. Look first
 
 ```bash

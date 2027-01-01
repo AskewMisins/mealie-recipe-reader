@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 from recipe_reader import Problem
-from recipe_reader.mealie import Mealie
+from recipe_reader.mealie import Mealie, key_would_be_readable
 
 SETTINGS = Path(__file__).with_name("settings.ini")
 
@@ -27,6 +27,11 @@ def connect():
         raise Problem(f"settings.ini has no line for {missing}.") from None
     if not address.startswith(("http://", "https://")):
         raise Problem("The address in settings.ini has to start with http:// or https://")
+    if key_would_be_readable(address):
+        raise Problem(
+            "This address is on the internet and starts with http://, so others could read your key on the way.\n"
+            "Use your Mealie's address at home or in your VPN, or an address with https://. Nothing was sent."
+        )
     return Mealie(address, key)
 
 
